@@ -1,0 +1,8 @@
+baseURL = 'https://example.org/'
+locale = 'zh-cn'
+defaultContentLanguage = 'zh-cn'
+title = '波仔的学习笔记'
+theme = 'PaperMod'
+
+[params]
+  ShowReadingTime = true
