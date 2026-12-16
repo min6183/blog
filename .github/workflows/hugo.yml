@@ -2,11 +2,11 @@ name: Ddeploy Hugo site to Pages
 
 on:
   push:
-    branches:[main]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
-  cotents: read
+  contents: read
   pages: write
   id-token: write
 
